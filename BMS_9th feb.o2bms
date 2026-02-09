@@ -1,0 +1,1964 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="1.8.0_461" class="java.beans.XMLDecoder">
+ <object class="bmsapp.DefaultProfile" id="DefaultProfile0">
+  <void property="balanceDelay">
+   <int>80</int>
+  </void>
+  <void property="balanceDeltaVoltage">
+   <int>50</int>
+  </void>
+  <void property="balanceDuration">
+   <int>1200</int>
+  </void>
+  <void property="balanceVoltage">
+   <int>36000</int>
+  </void>
+  <void property="batteryTypeId">
+   <int>1202</int>
+  </void>
+  <void property="bmsSettings1">
+   <int>16416</int>
+  </void>
+  <void property="canbus2Frequency">
+   <int>3</int>
+  </void>
+  <void property="canbusFrequency">
+   <int>3</int>
+  </void>
+  <void property="captestHighCellvTolerance">
+   <int>5000</int>
+  </void>
+  <void property="captestLowCellvTolerance">
+   <int>10000</int>
+  </void>
+  <void property="cclTemperatureTable">
+   <void index="9">
+    <double>30.0</double>
+   </void>
+   <void index="10">
+    <double>60.0</double>
+   </void>
+   <void index="11">
+    <double>90.0</double>
+   </void>
+   <void index="12">
+    <double>90.0</double>
+   </void>
+   <void index="13">
+    <double>90.0</double>
+   </void>
+   <void index="14">
+    <double>90.0</double>
+   </void>
+   <void index="15">
+    <double>90.0</double>
+   </void>
+   <void index="16">
+    <double>90.0</double>
+   </void>
+   <void index="17">
+    <double>50.0</double>
+   </void>
+   <void index="18">
+    <double>30.0</double>
+   </void>
+   <void index="19">
+    <double>30.0</double>
+   </void>
+   <void index="20">
+    <double>30.0</double>
+   </void>
+   <void index="21">
+    <double>30.0</double>
+   </void>
+  </void>
+  <void property="chargeRelayCurrentRestoreDelay">
+   <int>5</int>
+  </void>
+  <void property="chargeRelayVoltageRestoreDelay">
+   <int>10</int>
+  </void>
+  <void property="chargedSOC">
+   <int>100</int>
+  </void>
+  <void property="currentSensorDivider1">
+   <int>3276</int>
+  </void>
+  <void property="currentSensorDivider2">
+   <int>204</int>
+  </void>
+  <void property="currentSensorMaxAmps">
+   <int>9600</int>
+  </void>
+  <void property="currentSensorMinAmps">
+   <int>8</int>
+  </void>
+  <void property="currentSensorPolarity">
+   <int>1</int>
+  </void>
+  <void property="currentSensorSelected">
+   <int>4</int>
+  </void>
+  <void property="currentSensorSwitchChan">
+   <int>1638</int>
+  </void>
+  <void property="currentSensorType">
+   <int>3</int>
+  </void>
+  <void id="BmsProfile$ProfileCustomFlagArray0" property="customFlags">
+   <void id="BmsProfile$ProfileCustomFlag0" index="0">
+    <void property="typeMatrix">
+     <void index="0">
+      <int>19</int>
+     </void>
+     <void index="1">
+      <int>21</int>
+     </void>
+     <void index="2">
+      <int>2</int>
+     </void>
+     <void index="3">
+      <int>3</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomFlag1" index="7">
+    <void property="typeMatrix">
+     <void index="0">
+      <int>22</int>
+     </void>
+    </void>
+   </void>
+  </void>
+  <void id="BmsProfile$ProfileCustomMessageArray0" property="customMessages">
+   <void id="BmsProfile$ProfileCustomMessage0" index="0">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>64</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>65</int>
+     </void>
+     <void index="5">
+      <int>129</int>
+     </void>
+     <void index="6">
+      <int>65</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>15</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="offMatrix">
+     <void index="7">
+      <int>1720</int>
+     </void>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>4</int>
+     </void>
+     <void index="2">
+      <int>6</int>
+     </void>
+     <void index="3">
+      <int>7</int>
+     </void>
+     <void index="4">
+      <int>8</int>
+     </void>
+     <void index="5">
+      <int>9</int>
+     </void>
+     <void index="7">
+      <int>15</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage1" index="1">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>64</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>64</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>14</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>13</int>
+     </void>
+     <void index="2">
+      <int>12</int>
+     </void>
+     <void index="4">
+      <int>15</int>
+     </void>
+     <void index="5">
+      <int>42</int>
+     </void>
+     <void index="6">
+      <int>40</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage2" index="2">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>128</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>192</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>12</int>
+     </void>
+     <void index="2">
+      <int>13</int>
+     </void>
+     <void index="4">
+      <int>14</int>
+     </void>
+     <void index="6">
+      <int>16</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage3" index="3">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>64</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>128</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>13</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>17</int>
+     </void>
+     <void index="2">
+      <int>18</int>
+     </void>
+     <void index="3">
+      <int>19</int>
+     </void>
+     <void index="4">
+      <int>20</int>
+     </void>
+     <void index="6">
+      <int>22</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage4" index="4">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>128</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>4</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>23</int>
+     </void>
+     <void index="2">
+      <int>24</int>
+     </void>
+     <void index="4">
+      <int>25</int>
+     </void>
+     <void index="6">
+      <int>28</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage5" index="5">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>64</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>64</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>5</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>29</int>
+     </void>
+     <void index="2">
+      <int>39</int>
+     </void>
+     <void index="4">
+      <int>40</int>
+     </void>
+     <void index="5">
+      <int>46</int>
+     </void>
+     <void index="6">
+      <int>41</int>
+     </void>
+     <void index="7">
+      <int>47</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage6" index="6">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>64</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>64</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>64</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>6</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>192</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>42</int>
+     </void>
+     <void index="1">
+      <int>45</int>
+     </void>
+     <void index="2">
+      <int>43</int>
+     </void>
+     <void index="3">
+      <int>44</int>
+     </void>
+     <void index="4">
+      <int>50</int>
+     </void>
+     <void index="6">
+      <int>62</int>
+     </void>
+     <void index="7">
+      <int>61</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage7" index="7">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>64</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>7</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>192</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>51</int>
+     </void>
+     <void index="2">
+      <int>52</int>
+     </void>
+     <void index="4">
+      <int>53</int>
+     </void>
+     <void index="6">
+      <int>64</int>
+     </void>
+     <void index="7">
+      <int>63</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage8" index="8">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>128</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>8</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>54</int>
+     </void>
+     <void index="2">
+      <int>55</int>
+     </void>
+     <void index="4">
+      <int>56</int>
+     </void>
+     <void index="6">
+      <int>57</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage9" index="9">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>128</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>9</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>58</int>
+     </void>
+     <void index="2">
+      <int>68</int>
+     </void>
+     <void index="4">
+      <int>67</int>
+     </void>
+     <void index="6">
+      <int>59</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage10" index="10">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>64</int>
+     </void>
+     <void index="1">
+      <int>128</int>
+     </void>
+     <void index="2">
+      <int>64</int>
+     </void>
+     <void index="3">
+      <int>128</int>
+     </void>
+     <void index="4">
+      <int>64</int>
+     </void>
+     <void index="5">
+      <int>128</int>
+     </void>
+     <void index="6">
+      <int>64</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>192</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>69</int>
+     </void>
+     <void index="1">
+      <int>60</int>
+     </void>
+     <void index="3">
+      <int>73</int>
+     </void>
+     <void index="5">
+      <int>49</int>
+     </void>
+     <void index="7">
+      <int>48</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage11" index="11">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>128</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+     <void index="2">
+      <int>128</int>
+     </void>
+     <void index="3">
+      <int>64</int>
+     </void>
+     <void index="4">
+      <int>128</int>
+     </void>
+     <void index="5">
+      <int>64</int>
+     </void>
+     <void index="6">
+      <int>128</int>
+     </void>
+     <void index="7">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>12</int>
+    </void>
+    <void property="id">
+     <int>11</int>
+    </void>
+    <void property="length">
+     <int>8</int>
+    </void>
+    <void property="messageFlags">
+     <int>64</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>82</int>
+     </void>
+     <void index="2">
+      <int>83</int>
+     </void>
+     <void index="4">
+      <int>33</int>
+     </void>
+     <void index="6">
+      <int>34</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage12" index="12">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>62</int>
+    </void>
+    <void property="id">
+     <int>1</int>
+    </void>
+    <void property="length">
+     <int>1</int>
+    </void>
+    <void property="messageFlags">
+     <int>66</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>5</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage13" index="13">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>62</int>
+    </void>
+    <void property="id">
+     <int>2</int>
+    </void>
+    <void property="length">
+     <int>1</int>
+    </void>
+    <void property="messageFlags">
+     <int>66</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>6</int>
+     </void>
+    </void>
+   </void>
+   <void id="BmsProfile$ProfileCustomMessage14" index="14">
+    <void property="flagMatrix">
+     <void index="0">
+      <int>64</int>
+     </void>
+     <void index="1">
+      <int>64</int>
+     </void>
+    </void>
+    <void property="frequency">
+     <int>62</int>
+    </void>
+    <void property="id">
+     <int>3</int>
+    </void>
+    <void property="length">
+     <int>1</int>
+    </void>
+    <void property="messageFlags">
+     <int>66</int>
+    </void>
+    <void property="typeMatrix">
+     <void index="0">
+      <int>4</int>
+     </void>
+    </void>
+   </void>
+  </void>
+  <void id="BmsProfile$ProfileCustomModeArray0" property="customModes">
+   <void index="0">
+    <void property="exitHighMode">
+     <int>1</int>
+    </void>
+    <void property="exitHighSoc">
+     <int>74</int>
+    </void>
+   </void>
+  </void>
+  <void property="dclTemperatureTable">
+   <void index="3">
+    <double>100.0</double>
+   </void>
+   <void index="4">
+    <double>200.0</double>
+   </void>
+   <void index="5">
+    <double>300.0</double>
+   </void>
+   <void index="6">
+    <double>500.0</double>
+   </void>
+   <void index="7">
+    <double>650.0</double>
+   </void>
+   <void index="8">
+    <double>650.0</double>
+   </void>
+   <void index="9">
+    <double>800.0</double>
+   </void>
+   <void index="10">
+    <double>800.0</double>
+   </void>
+   <void index="11">
+    <double>800.0</double>
+   </void>
+   <void index="12">
+    <double>800.0</double>
+   </void>
+   <void index="13">
+    <double>800.0</double>
+   </void>
+   <void index="14">
+    <double>800.0</double>
+   </void>
+   <void index="15">
+    <double>800.0</double>
+   </void>
+   <void index="16">
+    <double>800.0</double>
+   </void>
+   <void index="17">
+    <double>800.0</double>
+   </void>
+   <void index="18">
+    <double>800.0</double>
+   </void>
+   <void index="19">
+    <double>800.0</double>
+   </void>
+   <void index="20">
+    <double>800.0</double>
+   </void>
+   <void index="21">
+    <double>800.0</double>
+   </void>
+  </void>
+  <void property="defaultMode">
+   <int>1</int>
+  </void>
+  <void property="depletedSOC">
+   <int>10</int>
+  </void>
+  <void property="derateHighSOCAmperage">
+   <int>9</int>
+  </void>
+  <void property="derateHighSOCStart">
+   <int>95</int>
+  </void>
+  <void property="derateHighTempCCLAmperage">
+   <int>4</int>
+  </void>
+  <void property="derateHighTempCCLStart">
+   <int>30</int>
+  </void>
+  <void property="derateHighTempDCLAmperage">
+   <int>30</int>
+  </void>
+  <void property="derateHighTempDCLStart">
+   <int>40</int>
+  </void>
+  <void property="derateLowSOCAmperage">
+   <int>20</int>
+  </void>
+  <void property="derateLowSOCStart">
+   <int>10</int>
+  </void>
+  <void property="derateLowTempCCLAmperage">
+   <int>6</int>
+  </void>
+  <void property="derateLowTempCCLStart">
+   <int>15</int>
+  </void>
+  <void property="derateLowTempDCLAmperage">
+   <int>12</int>
+  </void>
+  <void property="derateLowTempDCLStart">
+   <int>5</int>
+  </void>
+  <void property="dischargeRelayCurrentRestoreDelay">
+   <int>1</int>
+  </void>
+  <void property="dischargeRelayVoltageRestoreDelay">
+   <int>1</int>
+  </void>
+  <void property="driftDelay">
+   <int>10</int>
+  </void>
+  <void id="BmsProfile$ProfileSOCDriftArray0" property="driftPoints">
+   <void index="0">
+    <void property="driftUpProhibit">
+     <boolean>true</boolean>
+    </void>
+    <void property="socPercent">
+     <int>16394</int>
+    </void>
+    <void property="voltage">
+     <int>32700</int>
+    </void>
+   </void>
+   <void index="1">
+    <void property="driftUpProhibit">
+     <boolean>true</boolean>
+    </void>
+    <void property="socPercent">
+     <int>16404</int>
+    </void>
+    <void property="voltage">
+     <int>34500</int>
+    </void>
+   </void>
+   <void index="2">
+    <void property="driftDownProhibit">
+     <boolean>true</boolean>
+    </void>
+    <void property="socPercent">
+     <int>32848</int>
+    </void>
+    <void property="voltage">
+     <int>40300</int>
+    </void>
+   </void>
+   <void index="3">
+    <void property="driftDownProhibit">
+     <boolean>true</boolean>
+    </void>
+    <void property="socPercent">
+     <int>32858</int>
+    </void>
+    <void property="voltage">
+     <int>41000</int>
+    </void>
+   </void>
+   <void index="4">
+    <void property="driftUpProhibit">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="5">
+    <void property="driftUpProhibit">
+     <boolean>true</boolean>
+    </void>
+   </void>
+  </void>
+  <void property="extendedBalancingMinimumVoltage">
+   <int>50000</int>
+  </void>
+  <void property="fanDeltaTemperature">
+   <int>3</int>
+  </void>
+  <void property="fanErrorPercent">
+   <int>20</int>
+  </void>
+  <void property="fanFrequency">
+   <int>5000</int>
+  </void>
+  <void property="fanMaxChargingSpeed">
+   <int>6</int>
+  </void>
+  <void property="fanMaxReadySpeed">
+   <int>6</int>
+  </void>
+  <void property="faultResistanceTable">
+   <void index="0">
+    <double>1440.0</double>
+   </void>
+   <void index="1">
+    <double>1277.0</double>
+   </void>
+   <void index="2">
+    <double>1130.0</double>
+   </void>
+   <void index="3">
+    <double>998.0</double>
+   </void>
+   <void index="4">
+    <double>880.0</double>
+   </void>
+   <void index="5">
+    <double>775.0</double>
+   </void>
+   <void index="6">
+    <double>683.0</double>
+   </void>
+   <void index="7">
+    <double>604.0</double>
+   </void>
+   <void index="8">
+    <double>536.0</double>
+   </void>
+   <void index="9">
+    <double>479.0</double>
+   </void>
+   <void index="10">
+    <double>433.0</double>
+   </void>
+   <void index="11">
+    <double>398.0</double>
+   </void>
+   <void index="12">
+    <double>372.0</double>
+   </void>
+   <void index="13">
+    <double>354.0</double>
+   </void>
+   <void index="14">
+    <double>346.0</double>
+   </void>
+   <void index="15">
+    <double>345.0</double>
+   </void>
+   <void index="16">
+    <double>345.0</double>
+   </void>
+   <void index="17">
+    <double>345.0</double>
+   </void>
+   <void index="18">
+    <double>345.0</double>
+   </void>
+   <void index="19">
+    <double>345.0</double>
+   </void>
+   <void index="20">
+    <double>345.0</double>
+   </void>
+   <void index="21">
+    <double>345.0</double>
+   </void>
+   <void index="22">
+    <double>345.0</double>
+   </void>
+   <void index="23">
+    <double>345.0</double>
+   </void>
+   <void index="24">
+    <double>345.0</double>
+   </void>
+  </void>
+  <void property="hotPackTemperature">
+   <int>70</int>
+  </void>
+  <void property="intresDCMultiplier">
+   <int>12</int>
+  </void>
+  <void property="intresDelay">
+   <int>360</int>
+  </void>
+  <void property="intresEvalBasePercent">
+   <int>10</int>
+  </void>
+  <void property="intresEvalCompPercent">
+   <int>5</int>
+  </void>
+  <void property="intresEvalTimeout">
+   <int>50</int>
+  </void>
+  <void property="intresMinBaseAmps">
+   <int>40</int>
+  </void>
+  <void property="intresMinCompAmps">
+   <int>20</int>
+  </void>
+  <void property="isolationClipping">
+   <int>3700</int>
+  </void>
+  <void property="isolationThreshold">
+   <int>3200</int>
+  </void>
+  <void property="j1772DefaultAcVoltage">
+   <int>110</int>
+  </void>
+  <void property="j1772MinAcCurrent">
+   <int>6</int>
+  </void>
+  <void property="j1939Address">
+   <int>243</int>
+  </void>
+  <void property="limitFlags">
+   <int>40</int>
+  </void>
+  <void property="loadedThermModules">
+   <int>1</int>
+  </void>
+  <void property="maxCclTemperature">
+   <int>50</int>
+  </void>
+  <void property="maxChargeAmperage">
+   <int>90</int>
+  </void>
+  <void property="maxChargeCellVoltage">
+   <int>42000</int>
+  </void>
+  <void property="maxChargePackVoltage">
+   <int>9500</int>
+  </void>
+  <void property="maxDclTemperature">
+   <int>50</int>
+  </void>
+  <void property="maxDischargeRelayReenableCount">
+   <int>3</int>
+  </void>
+  <void property="maximumCCL">
+   <int>90</int>
+  </void>
+  <void property="maximumCellVoltage">
+   <int>42000</int>
+  </void>
+  <void property="maximumDCL">
+   <int>800</int>
+  </void>
+  <void property="maximumDacCCL">
+   <int>90</int>
+  </void>
+  <void property="maximumDacDCL">
+   <int>800</int>
+  </void>
+  <void property="maximumPackVoltage">
+   <int>9500</int>
+  </void>
+  <void property="minDclTemperature">
+   <int>-20</int>
+  </void>
+  <void property="minimumBalanceVoltage">
+   <int>33000</int>
+  </void>
+  <void property="minimumCellVoltage">
+   <int>25000</int>
+  </void>
+  <void property="minimumChargeCellVoltage">
+   <int>18000</int>
+  </void>
+  <void property="minimumFanTemperature">
+   <int>28</int>
+  </void>
+  <void property="minimumParallelModules">
+   <int>1</int>
+  </void>
+  <void property="minimumSOH">
+   <int>50</int>
+  </void>
+  <void property="mpeHighTemperature">
+   <int>85</int>
+  </void>
+  <void property="mpeLowTemperature">
+   <int>-40</int>
+  </void>
+  <void property="mpeType">
+   <int>129</int>
+  </void>
+  <void property="mpi1Type">
+   <int>8</int>
+  </void>
+  <void property="mpi2Type">
+   <int>8</int>
+  </void>
+  <void property="mpi3Type">
+   <int>8</int>
+  </void>
+  <void property="mpo2ExtraOff">
+   <int>43000</int>
+  </void>
+  <void property="mpo2HighTemperature">
+   <int>85</int>
+  </void>
+  <void property="mpo2LowTemperature">
+   <int>-40</int>
+  </void>
+  <void property="mpo2Type">
+   <int>1</int>
+  </void>
+  <void property="mpo3HighTemperature">
+   <int>85</int>
+  </void>
+  <void property="mpo3LowTemperature">
+   <int>-40</int>
+  </void>
+  <void property="mpo3Type">
+   <int>10</int>
+  </void>
+  <void property="mpo4HighTemperature">
+   <int>85</int>
+  </void>
+  <void property="mpo4LowTemperature">
+   <int>-40</int>
+  </void>
+  <void property="mpo4Type">
+   <int>10</int>
+  </void>
+  <void property="mpoExtraOff">
+   <int>42500</int>
+  </void>
+  <void property="mpoFunction">
+   <int>1</int>
+  </void>
+  <void property="mpoHighTemperature">
+   <int>85</int>
+  </void>
+  <void property="mpoLowTemperature">
+   <int>-40</int>
+  </void>
+  <void property="obd2EcuId">
+   <int>2019</int>
+  </void>
+  <void property="parallelStrings">
+   <int>1</int>
+  </void>
+  <void property="peakCclOffset">
+   <int>10</int>
+  </void>
+  <void property="peakDclOffset">
+   <int>30</int>
+  </void>
+  <void property="peakDecCclTime">
+   <int>30</int>
+  </void>
+  <void property="peakDecDclTime">
+   <int>30</int>
+  </void>
+  <void property="peakIncCclTime">
+   <int>10</int>
+  </void>
+  <void property="peakIncDclTime">
+   <int>150</int>
+  </void>
+  <void property="peakIncRelayCclTime">
+   <int>10</int>
+  </void>
+  <void property="peakIncRelayDclTime">
+   <int>10</int>
+  </void>
+  <void id="BmsProfile$ProfilePopulationTableArray0" property="populationTable">
+   <void index="0">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="1">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="2">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="3">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="4">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="5">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="6">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="7">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="8">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="9">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="10">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="11">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="12">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="13">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="14">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="15">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="16">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="17">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="18">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="19">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="20">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="21">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="22">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="23">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="36">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="37">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="38">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="39">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="40">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="41">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="42">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="43">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="44">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="45">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="46">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="47">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="48">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="49">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="50">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="51">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="52">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="53">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="54">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="55">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="56">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="57">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="58">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="59">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="72">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="73">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="74">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="75">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="76">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="77">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="78">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="79">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="80">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="81">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="82">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="83">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="84">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="85">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="86">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="87">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="88">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="89">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="90">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="91">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="92">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="93">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="94">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="95">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="108">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="109">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="110">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="111">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="112">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="113">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="114">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="115">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="116">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="117">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="118">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="119">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="120">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="121">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="122">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="123">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="124">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="125">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="126">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="127">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="128">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="129">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="130">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+   <void index="131">
+    <void property="populated">
+     <boolean>true</boolean>
+    </void>
+   </void>
+  </void>
+  <void property="profileStr">
+   <string>0303000007E30000002328A41061A827100000251C000000000000005A0320000000000000005AA410251C000000413D00000A6203010A64320A14050C0F065F09281E1E042800328CA004B000501C03000000002232010532FE1E0A960A1E1E00000000010E740C8000000CCC000000CC00000666258000080001680500140C140A002832060600000000000000005A03200080E800007D014020010800000000000000000000000000000C000004E20001A604000000D855010000A7F8D8550A00000000D8550A00000000D8558100000000D85508000008000004B2460000000003000C533A530A0501010A0A0A0001F332EC32000006000027101388000000000000000000000000006E01000000000000C3500000000000000000000000004650000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006400C8012C01F4028A028A0320032003200320032003200320032003200320032003200320000000000000000000000000000000000000000000000000001E003C005A005A005A005A005A005A0032001E001E001E001E0000000000008000800080008000800080008000800080008000800080008000800080008000800080008000800080008000800080000000000000000000000000000000000000000000000000008000800080008000800080008000800080008000800080008000800080008000800080008000800080008000800080000000000000000000000000000000000000000000000000008000800080008000800080008000800080008000800080008000800080008000800080008000800080008000800080000000000000000000000000000000000000000000000000008000800080008000800080008000800080008000800080008000800080008000800080008000800080008000800080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004A000001000000000000000000000000000000000000000000000000000000000000000000000000000000000005A004FD046A03E60370030702AB025C021801DF01B1018E01740162015A0159015901590159015901590159015901590159000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002D0027E023501F301B801830155012E010C00EF00D800C700BA00B100AD00AC00AC00AC00AC00AC00AC00AC00AC00AC00AC00000000000000000000000000000000000000000000000000400A7FBC401486C480509D6C805AA02840000000400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000131502030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000016000000000000000000000F0C0800408040404041814140040006070809000F000000000000000000000000000006B8000000000000000000000000000000000000000000000000000000000000000000010001000100010001000100010001000100010001000100010001000100010000000E0C08004080408040404040400D000C000F2A2800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100010001000100010001000100010001000100010001000100010001000100000000000800C080408040804080400C000D000E00100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010001000100010001000100010001000100010001000100010001000100010000000D0C080040804040408040804011001213140016000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000040C08004080408040804080401700180019001C000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000050C08004080408040404040401D002700282E292F0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000060C0800C040404040804040402A2D2B2C32003E3D0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000070C0800C08040804080404040330034003500403F0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000080C080040804080408040804036003700380039000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000090C08004080408040804080403A00440043003B00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100010001000100010001000100010001000100010001000100010001000100000000000800C04080408040804040453C00490031003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010001000100010001000100010001000100010001000100010001000100010000000B0C080040804080408040804052005300210022000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000013E010042400000000000000005000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000023E010042400000000000000006000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000100010001000100010001000100010001000100010001000100010001000000033E0100424040000000000000040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010001000100010001000100010001000100010001000100010001000100010000C796</string>
+  </void>
+  <void property="pulseDCL">
+   <int>12</int>
+  </void>
+  <void property="pulseDCLIncrement">
+   <int>1</int>
+  </void>
+  <void property="pulseDCLTimer">
+   <int>1250</int>
+  </void>
+  <void property="relaysPopulated">
+   <int>34</int>
+  </void>
+  <void property="resistanceTable">
+   <void index="0">
+    <double>720.0</double>
+   </void>
+   <void index="1">
+    <double>638.0</double>
+   </void>
+   <void index="2">
+    <double>565.0</double>
+   </void>
+   <void index="3">
+    <double>499.0</double>
+   </void>
+   <void index="4">
+    <double>440.0</double>
+   </void>
+   <void index="5">
+    <double>387.0</double>
+   </void>
+   <void index="6">
+    <double>341.0</double>
+   </void>
+   <void index="7">
+    <double>302.0</double>
+   </void>
+   <void index="8">
+    <double>268.0</double>
+   </void>
+   <void index="9">
+    <double>239.0</double>
+   </void>
+   <void index="10">
+    <double>216.0</double>
+   </void>
+   <void index="11">
+    <double>199.0</double>
+   </void>
+   <void index="12">
+    <double>186.0</double>
+   </void>
+   <void index="13">
+    <double>177.0</double>
+   </void>
+   <void index="14">
+    <double>173.0</double>
+   </void>
+   <void index="15">
+    <double>172.0</double>
+   </void>
+   <void index="16">
+    <double>172.0</double>
+   </void>
+   <void index="17">
+    <double>172.0</double>
+   </void>
+   <void index="18">
+    <double>172.0</double>
+   </void>
+   <void index="19">
+    <double>172.0</double>
+   </void>
+   <void index="20">
+    <double>172.0</double>
+   </void>
+   <void index="21">
+    <double>172.0</double>
+   </void>
+   <void index="22">
+    <double>172.0</double>
+   </void>
+   <void index="23">
+    <double>172.0</double>
+   </void>
+   <void index="24">
+    <double>172.0</double>
+   </void>
+  </void>
+  <void property="simulatedPack100SOC">
+   <int>98</int>
+  </void>
+  <void property="simulatedPackAmphours">
+   <int>65</int>
+  </void>
+  <void property="simulatedPackStartSOC">
+   <int>61</int>
+  </void>
+  <void property="simulatedPackZeroSOC">
+   <int>10</int>
+  </void>
+  <void property="thermResistanceChecksum">
+   <int>14931</int>
+  </void>
+  <void property="thermistorBvalue">
+   <int>3155</int>
+  </void>
+  <void property="totalAmphours">
+   <int>9000</int>
+  </void>
+  <void property="totalCells">
+   <int>96</int>
+  </void>
+  <void property="voltageDerateCclTime">
+   <int>1</int>
+  </void>
+  <void property="voltageDerateDclTime">
+   <int>50</int>
+  </void>
+  <void property="voltageDerateFailTime">
+   <int>254</int>
+  </void>
+  <void property="voltageRestoreCclTime">
+   <int>50</int>
+  </void>
+  <void property="voltageRestoreDclTime">
+   <int>5</int>
+  </void>
+  <void property="weakcellVariance">
+   <int>10000</int>
+  </void>
+ </object>
+</java>
